@@ -52,3 +52,7 @@
 ![](https://vilijur.fish/fish/satan.jpg)
 
 ![](https://vilijur.fish/fish/fish-stick-doododooodooodoododododoodooooooooo.jpg)
+
+![](https://vilijur.fish/fish/Sockeye-Station-fish.jpg)
+
+more fish in 2027
